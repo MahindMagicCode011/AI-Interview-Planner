@@ -1,0 +1,6 @@
+{
+  "name": "AI Interview Planner",
+  "description": "Smart Interview Preparation System for college students and freshers entering campus placements, featuring AI resume analysis, role-based question practice, AI mock interviews, and weekly study planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
